@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "680103125730",
+    "project_id": "devinterview-ai-40a3b",
+    "storage_bucket": "devinterview-ai-40a3b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:680103125730:android:570d1a46a9aa484eda74bb",
+        "android_client_info": {
+          "package_name": "com.devinterview.devinterview_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDB6ef91EyV7r-oRmuICAu_mNxqzpOmTgQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

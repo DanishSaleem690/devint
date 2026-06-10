@@ -1,0 +1,28 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "storage": {
+    "rules": "storage.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "devinterview-ai-40a3b",
+          "appId": "1:680103125730:android:570d1a46a9aa484eda74bb",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "devinterview-ai-40a3b",
+          "configurations": {
+            "android": "1:680103125730:android:570d1a46a9aa484eda74bb",
+            "ios": "1:680103125730:ios:7d3464814837a097da74bb"
+          }
+        }
+      }
+    }
+  }
+}
